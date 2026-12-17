@@ -1,0 +1,627 @@
+/* main.css - تنسيقات صفحة الطائف */
+
+@font-face {
+  font-family: "El Messiri";
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  src: url("../fonts/elmessiri-500-arabic.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+@font-face {
+  font-family: "El Messiri";
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  src: url("../fonts/elmessiri-500-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "El Messiri";
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("../fonts/elmessiri-700-arabic.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+@font-face {
+  font-family: "El Messiri";
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("../fonts/elmessiri-700-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "IBM Plex Sans Arabic";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("../fonts/plex-400-arabic.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+@font-face {
+  font-family: "IBM Plex Sans Arabic";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("../fonts/plex-400-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "IBM Plex Sans Arabic";
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  src: url("../fonts/plex-500-arabic.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+@font-face {
+  font-family: "IBM Plex Sans Arabic";
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  src: url("../fonts/plex-500-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "IBM Plex Sans Arabic";
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  src: url("../fonts/plex-600-arabic.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+@font-face {
+  font-family: "IBM Plex Sans Arabic";
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  src: url("../fonts/plex-600-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* ===== أساسيات ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "IBM Plex Sans Arabic", Tahoma, sans-serif;
+  font-size: 17px;
+  line-height: 1.85;
+  color: #2a2f2c;
+  background: #faf7f2;
+}
+
+img {
+  display: block;
+  width: 100%;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+h1, h2, h3 {
+  font-family: "El Messiri", Tahoma, sans-serif;
+  color: #173d2e;
+  line-height: 1.4;
+}
+
+h2 {
+  font-size: 36px;
+}
+
+.tag {
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #b0336a;
+  background: #f7e1ea;
+  padding: 2px 14px;
+  border-radius: 20px;
+  margin-bottom: 14px;
+}
+
+.section-lead {
+  color: #68716c;
+  margin-bottom: 30px;
+}
+
+/* ===== تقسيم الصفحة: قائمة جانبية + محتوى ===== */
+.page {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+}
+
+.side {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  background: #173d2e;
+  color: #e6efe9;
+  padding: 36px 26px;
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-name {
+  display: block;
+  font-family: "El Messiri", sans-serif;
+  font-size: 38px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.2;
+}
+
+.brand-sub {
+  font-size: 14px;
+  color: #e9a9c3;
+}
+
+.side-nav {
+  margin-top: 44px;
+}
+
+.side-nav a {
+  display: block;
+  padding: 9px 12px;
+  margin-bottom: 4px;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.side-nav a:hover {
+  background: #24553f;
+  color: #fff;
+}
+
+.side-note {
+  margin-top: auto;
+  font-size: 13px;
+  line-height: 1.7;
+  border-top: 1px solid #386750;
+  padding-top: 16px;
+}
+
+.side-note b {
+  font-size: 16px;
+  color: #fff;
+}
+
+.content {
+  min-width: 0;
+}
+
+.content > section {
+  padding: 70px 56px;
+}
+
+/* ===== المقدمة ===== */
+.intro {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: 50px;
+  align-items: center;
+}
+
+.intro h1 {
+  font-size: 54px;
+  line-height: 1.3;
+  margin-bottom: 18px;
+}
+
+.intro-text p {
+  max-width: 520px;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 26px;
+  background: #b0336a;
+  color: #fff;
+  font-weight: 600;
+  padding: 11px 32px;
+  border-radius: 30px;
+}
+
+.button:hover {
+  background: #8f2553;
+}
+
+.link {
+  margin-right: 18px;
+  color: #173d2e;
+  border-bottom: 1px solid #173d2e;
+  font-size: 15px;
+}
+
+/* الصورة على شكل قوس */
+.intro-photo {
+  position: relative;
+}
+
+.intro-photo img {
+  height: 520px;
+  object-fit: cover;
+  border-radius: 200px 200px 10px 10px;
+}
+
+.photo-label {
+  position: absolute;
+  bottom: 18px;
+  right: -14px;
+  background: #fff;
+  color: #173d2e;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 4px 18px;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== لماذا ===== */
+.why {
+  background: #fff;
+  border-top: 1px solid #ebe5da;
+  border-bottom: 1px solid #ebe5da;
+}
+
+.why-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 36px;
+  margin-top: 30px;
+  counter-reset: why;
+}
+
+.why-item {
+  counter-increment: why;
+}
+
+/* الرقم قبل كل عنصر */
+.why-item::before {
+  content: counter(why);
+  display: block;
+  width: 44px;
+  height: 44px;
+  line-height: 44px;
+  text-align: center;
+  font-family: "El Messiri", sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #b0336a;
+  border: 2px solid #b0336a;
+  border-radius: 50%;
+  margin-bottom: 14px;
+}
+
+.why-item h3 {
+  font-size: 22px;
+  margin-bottom: 6px;
+}
+
+.why-item p {
+  font-size: 16px;
+  color: #4d5550;
+}
+
+/* ===== الورد ===== */
+.content > .rose {
+  background: url("../images/rose-harvest.jpg") center / cover no-repeat;
+  padding-top: 90px;
+  padding-bottom: 90px;
+}
+
+.rose-card {
+  background: #fff;
+  max-width: 540px;
+  padding: 38px 40px;
+  border-radius: 14px;
+}
+
+.rose-card h2 {
+  color: #8f2553;
+  margin-bottom: 10px;
+}
+
+.rose-card p {
+  margin-bottom: 12px;
+}
+
+.rose-facts {
+  list-style: none;
+  display: flex;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.rose-facts li {
+  flex: 1;
+  background: #f7e1ea;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.rose-facts b {
+  display: block;
+  color: #8f2553;
+  font-size: 15px;
+}
+
+/* ===== البطاقات ===== */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #ebe5da;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: box-shadow 0.3s, transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(23, 61, 46, 0.12);
+}
+
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 18px 20px 22px;
+}
+
+.card h3 {
+  font-size: 22px;
+}
+
+.card p {
+  font-size: 15px;
+  color: #4d5550;
+  margin: 4px 0 12px;
+}
+
+.where {
+  font-size: 13px;
+  color: #173d2e;
+  background: #e3eee7;
+  padding: 2px 12px;
+  border-radius: 20px;
+}
+
+/* ===== برنامج اليوم ===== */
+.day {
+  background: #173d2e;
+  color: #dfe9e3;
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 50px;
+  align-items: center;
+}
+
+.day h2,
+.day h3 {
+  color: #fff;
+}
+
+.day .section-lead {
+  color: #a9c2b4;
+}
+
+.plan {
+  list-style: none;
+  border-right: 2px solid #3b6b54;
+  padding-right: 26px;
+}
+
+.plan li {
+  position: relative;
+  display: flex;
+  gap: 22px;
+  padding-bottom: 22px;
+}
+
+/* النقطة على الخط */
+.plan li::before {
+  content: "";
+  position: absolute;
+  right: -34px;
+  top: 9px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #e9a9c3;
+}
+
+.time {
+  flex: 0 0 80px;
+  font-weight: 600;
+  color: #e9a9c3;
+}
+
+.plan h3 {
+  font-size: 20px;
+}
+
+.plan p {
+  font-size: 15px;
+}
+
+.day-photo img {
+  height: 440px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* ===== الفواكه ===== */
+.fruit {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.fruit img {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 8px solid #fff;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.fruit h2 {
+  margin-bottom: 8px;
+}
+
+dl {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: 150px 1fr;
+}
+
+dt, dd {
+  padding: 10px 0;
+  border-bottom: 1px solid #e4dccd;
+}
+
+dt {
+  font-weight: 600;
+  color: #b0336a;
+}
+
+/* ===== الأسئلة ===== */
+.faq {
+  background: #fff;
+  border-top: 1px solid #ebe5da;
+}
+
+.faq h2 {
+  margin-bottom: 24px;
+}
+
+details {
+  border: 1px solid #e4dccd;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  padding: 0 22px;
+  max-width: 760px;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: 600;
+  padding: 14px 0;
+  color: #173d2e;
+}
+
+details[open] {
+  background: #faf7f2;
+}
+
+details p {
+  padding-bottom: 16px;
+  color: #4d5550;
+}
+
+/* ===== الجوال والتابلت ===== */
+@media (max-width: 1000px) {
+  .intro,
+  .day,
+  .fruit {
+    grid-template-columns: 1fr;
+  }
+
+  .cards,
+  .why-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .fruit img {
+    max-width: 260px;
+  }
+}
+
+@media (max-width: 700px) {
+  .page {
+    display: block;
+  }
+
+  .side {
+    height: auto;
+    padding: 14px 18px;
+  }
+
+  .brand-name {
+    font-size: 26px;
+    display: inline;
+  }
+
+  .side-nav {
+    margin-top: 8px;
+    white-space: nowrap;
+    overflow-x: auto;
+  }
+
+  .side-nav a {
+    display: inline-block;
+    font-size: 14px;
+    padding: 4px 8px;
+  }
+
+  .side-note {
+    display: none;
+  }
+
+  .content > section {
+    padding: 44px 20px;
+  }
+
+  .intro h1 {
+    font-size: 36px;
+  }
+
+  h2 {
+    font-size: 28px;
+  }
+
+  .intro-photo img {
+    height: 360px;
+  }
+
+  .photo-label {
+    right: 10px;
+  }
+
+  .cards,
+  .why-list {
+    grid-template-columns: 1fr;
+  }
+
+  .rose-card {
+    padding: 24px;
+  }
+
+  .rose-facts {
+    flex-direction: column;
+  }
+
+  dl {
+    grid-template-columns: 110px 1fr;
+  }
+}
